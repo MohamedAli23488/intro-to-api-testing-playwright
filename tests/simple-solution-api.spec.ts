@@ -55,7 +55,7 @@ test('post order with correct data should receive code 201', async ({ request })
 test('post order with Incorrect data should receive code 400', async ({ request }) => {
   // prepare request body
   const requestBody = {
-    status: 'OP',
+    status: 'OPE',
     courierId: '0',
     customerName: 'string',
     customerPhone: 'string',
